@@ -6,6 +6,9 @@ import Services from './components/Services'
 import OurWork from './components/OurWork'
 import Teams from './components/Teams'
 import ContactUs from './components/ContactUs'
+import TestOne from './components/TestOne'
+import Akhil from './Akhil'
+
 
 
 
@@ -19,9 +22,11 @@ const [theme, setTheme] = useState('locaStorage.getItem("theme") ? localStorage.
       <Hero />
       <TrustedBy />
       <Services />
-      <OurWork />
       <Teams />
+      <TestOne />
+      <Akhil />
       <ContactUs />
+      
     </div>
   );
 }
